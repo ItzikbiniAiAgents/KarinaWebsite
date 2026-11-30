@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<script type="module">import '@fontsource-variable/archivo/wdth.css'; import '@fontsource-variable/heebo';</script>
+<style>
+  html,body{margin:0;background:#090909}
+  .og{width:1200px;height:630px;position:relative;overflow:hidden;background:#090909;color:#f8f7f3;font-family:'Heebo Variable'}
+  .og::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 78% 40%,rgba(213,167,109,.14),transparent 55%)}
+  .frames{position:absolute;left:40px;top:-40px;display:flex;gap:16px;transform:rotate(-6deg)}
+  .frames img{width:170px;height:302px;object-fit:cover;border-radius:6px;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+  .frames .col{display:flex;flex-direction:column;gap:16px}
+  .frames .col:nth-child(2){margin-top:-90px}
+  .copy{position:absolute;right:70px;top:0;bottom:0;width:560px;display:flex;flex-direction:column;justify-content:center;gap:26px;z-index:2}
+  .copy svg{width:520px;height:auto}
+  .slogan{font-family:'Archivo Variable';font-weight:800;font-stretch:112%;font-size:40px;letter-spacing:-.02em;direction:ltr;text-align:right;white-space:nowrap}
+  .slogan em{font-style:normal;color:#d5a76d}
+  .sub{font-size:28px;color:#a8a095}
+  .shade{position:absolute;inset:0;background:linear-gradient(to left,#090909 42%,rgba(9,9,9,.2) 75%,rgba(9,9,9,.5));z-index:1}
+</style></head><body>
+<div class="og">
+  <div class="frames">
+    <div class="col"><img src="/public/media/reel.jpg"><img src="/public/media/glow.jpg"></div>
+    <div class="col"><img src="/public/media/garden.jpg"><img src="/public/media/protect.jpg"><img src="/public/media/balance.jpg"></div>
+    <div class="col"><img src="/public/media/farm.jpg"><img src="/public/media/bathroom.jpg"></div>
+  </div>
+  <div class="shade"></div>
+  <div class="copy">
+    <img src="/public/logo.svg" style="width:520px">
+    <div class="slogan">NO CAMERA. <em>NO LIMITS.</em></div>
+    <div class="sub">סטודיו לפרסומות AI</div>
+  </div>
+</div></body></html>

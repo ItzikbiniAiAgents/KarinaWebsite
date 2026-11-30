@@ -1,0 +1,27 @@
+{
+  "name": "blishot-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "media": "bash scripts/encode-media.sh",
+    "logo": "node scripts/build-logo.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.2.5",
+    "@fontsource-variable/heebo": "^5.2.5",
+    "@fontsource/instrument-serif": "^5.2.5",
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.4",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "opentype.js": "^1.3.4",
+    "playwright-core": "^1.52.0",
+    "vite": "^6.3.5"
+  }
+}

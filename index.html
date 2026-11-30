@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BLISHOT | סטודיו לפרסומות AI</title>
+  <meta name="description" content="BLISHOT, סטודיו לפרסומות AI. פרסומות מוצר, סרטי מותג ותוכן לרשתות שנוצרים בבינה מלאכותית, בלי צילומים, בלי סט ובלי גבולות. NO CAMERA. NO LIMITS.">
+  <meta name="theme-color" content="#080706">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:site_name" content="BLISHOT">
+  <meta property="og:title" content="BLISHOT | סטודיו לפרסומות AI">
+  <meta property="og:description" content="פרסומות וסרטי מותג קולנועיים שנוצרים בבינה מלאכותית. NO CAMERA. NO LIMITS.">
+  <meta property="og:image" content="/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <script>
+    document.documentElement.classList.add('js');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('is-loading');
+  </script>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+<!--LOGO_SYMBOL-->
+
+<a class="skip" href="#studio">דילוג לתוכן</a>
+
+<div class="loader" aria-hidden="true">
+  <!--LOGO_INLINE-->
+  <span class="loader__bar"><span></span></span>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__ring"></span><span class="cursor__label" lang="en">PLAY</span></div>
+
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="#top" aria-label="BLISHOT, חזרה לראש העמוד"><svg class="logo" aria-hidden="true"><use href="#logo"/></svg></a>
+    <nav class="nav" id="nav" aria-label="ניווט ראשי">
+      <ul>
+        <li><a href="#work">עבודות</a></li>
+        <li><a href="#services">שירותים</a></li>
+        <li><a href="#process">תהליך</a></li>
+        <li><a href="#faq">שאלות</a></li>
+        <li class="nav__cta"><a class="btn btn--metal btn--sm magnetic" href="#contact">בואו נדבר</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="פתיחת תפריט"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO: the showreel floats at the centre, the work orbits around it -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <canvas class="hero__canvas" aria-hidden="true"></canvas>
+    <div class="hero__fallback" aria-hidden="true">
+      <img src="/media/glow.webp" alt="" width="720" height="1280">
+      <img src="/media/garden.webp" alt="" width="720" height="1280">
+      <img src="/media/farm.webp" alt="" width="720" height="1280">
+    </div>
+
+    <div class="hero__content">
+      <h1 class="hero__title" id="hero-title" lang="en" dir="ltr">
+        <span class="mask"><span class="t-sans">No camera.</span></span>
+        <span class="mask"><span class="t-serif">No limits.</span></span>
+      </h1>
+      <p class="hero__lead"><span class="hero__tag">סטודיו לפרסומות AI</span> פרסומות קולנועיות למותגים, בלי מצלמה אחת על הסט.</p>
+      <div class="hero__actions">
+        <button class="btn btn--metal magnetic" type="button" data-play="reel" data-caption="BLISHOT · Showreel" data-cursor="play">
+          <span class="play-ico" aria-hidden="true"></span><span>לצפייה בשואוריל</span>
+        </button>
+        <a class="btn btn--glass magnetic" href="#work">לעבודות</a>
+      </div>
+    </div>
+
+    <button class="hero__pause" type="button" aria-label="השהיית האנימציה" aria-pressed="false"><span aria-hidden="true"></span></button>
+  </section>
+
+  <!-- STUDIO -->
+  <section class="studio" id="studio" aria-labelledby="studio-title">
+    <div class="ambient ambient--a" aria-hidden="true"></div>
+    <p class="eyebrow" lang="en" dir="ltr">The Studio</p>
+    <h2 class="studio__statement" id="studio-title" data-words>אני לא מצלמת פרסומות. אני מדמיינת אותן, <em>ואז הופכת אותן לאמיתיות.</em></h2>
+    <p class="studio__text">BLISHOT הוא סטודיו בוטיק לפרסומות AI. אני יוצרת סרטים למותגים שרוצים להיראות כמו הפקה קולנועית, בלי ימי צילום ובלי לוקיישנים. ה-AI הוא רק הכלי. ההבדל הוא בעין: האור, הקומפוזיציה, הקצב, והרגע שבו מוצר הופך לסיפור.</p>
+    <ul class="clients" aria-label="מותגים שעבדתי איתם">
+      <li lang="en">L’AMBRE</li>
+      <li lang="en">MON CŒUR</li>
+      <li>מחלבות ז׳אן</li>
+    </ul>
+  </section>
+
+  <!-- WORK -->
+  <section class="more" id="work" aria-labelledby="work-title">
+    <header class="section-head">
+      <p class="eyebrow" lang="en" dir="ltr">Selected Works</p>
+      <h2 class="title" id="work-title" lang="en" dir="ltr"><span class="t-sans">The</span> <span class="t-serif">work</span></h2>
+    </header>
+    <div class="more__grid">
+      <button class="card tilt" type="button" data-play="garden" data-caption="MON CŒUR · סרט מותג" data-cursor="play" aria-label="צפייה בסרטון: MON CŒUR, סרט מותג">
+        <span class="card__media"><picture><source srcset="/media/garden.webp" type="image/webp"><img src="/media/garden.jpg" alt="" loading="lazy" decoding="async" width="720" height="1280"></picture><video muted loop playsinline preload="none" data-src="/media/garden-pre" aria-hidden="true"></video></span>
+        <span class="card__meta"><span class="card__brand" lang="en">MON CŒUR</span><span class="card__sub">סרט מותג · קוסמטיקה</span></span>
+      </button>
+      <button class="card tilt" type="button" data-play="glow" data-caption="L'AMBRE · Glow" data-cursor="play" aria-label="צפייה בסרטון: L'AMBRE, Glow">
+        <span class="card__media"><picture><source srcset="/media/glow.webp" type="image/webp"><img src="/media/glow.jpg" alt="" loading="lazy" decoding="async" width="720" height="1280"></picture><video muted loop playsinline preload="none" data-src="/media/glow-pre" aria-hidden="true"></video></span>
+        <span class="card__meta"><span class="card__brand" lang="en">L’AMBRE <i>Glow</i></span><span class="card__sub">פרסומת מוצר</span></span>
+      </button>
+      <button class="card tilt" type="button" data-play="farm" data-caption="מחלבות ז׳אן · מהמשק לשולחן" data-cursor="play" aria-label="צפייה בסרטון: מחלבות ז׳אן, מהמשק לשולחן">
+        <span class="card__media"><picture><source srcset="/media/farm.webp" type="image/webp"><img src="/media/farm.jpg" alt="" loading="lazy" decoding="async" width="720" height="1280"></picture><video muted loop playsinline preload="none" data-src="/media/farm-pre" aria-hidden="true"></video></span>
+        <span class="card__meta"><span class="card__brand">מחלבות ז׳אן</span><span class="card__sub">מהמשק לשולחן · סרט מותג</span></span>
+      </button>
+      <button class="card tilt" type="button" data-play="protect" data-caption="L'AMBRE · Protect" data-cursor="play" aria-label="צפייה בסרטון: L'AMBRE, Protect">
+        <span class="card__media"><picture><source srcset="/media/protect.webp" type="image/webp"><img src="/media/protect.jpg" alt="" loading="lazy" decoding="async" width="720" height="1280"></picture><video muted loop playsinline preload="none" data-src="/media/protect-pre" aria-hidden="true"></video></span>
+        <span class="card__meta"><span class="card__brand" lang="en">L’AMBRE <i>Protect</i></span><span class="card__sub">פרסומת מוצר</span></span>
+      </button>
+      <button class="card tilt" type="button" data-play="reel" data-caption="BLISHOT · Showreel" data-cursor="play" aria-label="צפייה בשואוריל של BLISHOT">
+        <span class="card__media"><picture><source srcset="/media/reel.webp" type="image/webp"><img src="/media/reel.jpg" alt="" loading="lazy" decoding="async" width="720" height="1280"></picture><video muted loop playsinline preload="none" data-src="/media/reel-pre" aria-hidden="true"></video></span>
+        <span class="card__meta"><span class="card__brand" lang="en">BLISHOT <i>Showreel</i></span><span class="card__sub">השואוריל של הסטודיו</span></span>
+      </button>
+      <button class="card tilt" type="button" data-play="bathroom" data-caption="MON CŒUR · פרסומת מוצר" data-cursor="play" aria-label="צפייה בסרטון: MON CŒUR, פרסומת מוצר">
+        <span class="card__media"><picture><source srcset="/media/bathroom.webp" type="image/webp"><img src="/media/bathroom.jpg" alt="" loading="lazy" decoding="async" width="720" height="1280"></picture><video muted loop playsinline preload="none" data-src="/media/bathroom-pre" aria-hidden="true"></video></span>
+        <span class="card__meta"><span class="card__brand" lang="en">MON CŒUR</span><span class="card__sub">פרסומת מוצר</span></span>
+      </button>
+      <button class="card tilt" type="button" data-play="balance" data-caption="L'AMBRE · Balance" data-cursor="play" aria-label="צפייה בסרטון: L'AMBRE, Balance">
+        <span class="card__media"><picture><source srcset="/media/balance.webp" type="image/webp"><img src="/media/balance.jpg" alt="" loading="lazy" decoding="async" width="720" height="1280"></picture><video muted loop playsinline preload="none" data-src="/media/balance-pre" aria-hidden="true"></video></span>
+        <span class="card__meta"><span class="card__brand" lang="en">L’AMBRE <i>Balance</i></span><span class="card__sub">פרסומת מוצר</span></span>
+      </button>
+      <button class="card tilt" type="button" data-play="home" data-caption="מחלבות ז׳אן · בוקר בבית" data-cursor="play" aria-label="צפייה בסרטון: מחלבות ז׳אן, בוקר בבית">
+        <span class="card__media"><picture><source srcset="/media/home.webp" type="image/webp"><img src="/media/home.jpg" alt="" loading="lazy" decoding="async" width="720" height="1280"></picture><video muted loop playsinline preload="none" data-src="/media/home-pre" aria-hidden="true"></video></span>
+        <span class="card__meta"><span class="card__brand">מחלבות ז׳אן</span><span class="card__sub">בוקר בבית</span></span>
+      </button>
+      <button class="card tilt" type="button" data-play="ugc" data-caption="AI UGC" data-cursor="play" aria-label="צפייה בסרטון: UGC ב-AI">
+        <span class="card__media"><picture><source srcset="/media/ugc.webp" type="image/webp"><img src="/media/ugc.jpg" alt="" loading="lazy" decoding="async" width="720" height="1280"></picture><video muted loop playsinline preload="none" data-src="/media/ugc-pre" aria-hidden="true"></video></span>
+        <span class="card__meta"><span class="card__brand" lang="en">AI UGC</span><span class="card__sub">תוכן בסגנון יוצרים</span></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- SERVICES: bento of living cards -->
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="ambient ambient--b" aria-hidden="true"></div>
+    <header class="section-head">
+      <p class="eyebrow" lang="en" dir="ltr">Services</p>
+      <h2 class="title" id="services-title" lang="en" dir="ltr"><span class="t-sans">What I</span> <span class="t-serif">create</span></h2>
+      <p class="section-head__lead">מרילס קצר ועד סרט מותג שלם. כל פורמט, כל פלטפורמה, אותה רמת גימור.</p>
+    </header>
+    <ul class="bento">
+      <li class="svc svc--wide tilt">
+        <video muted loop playsinline preload="none" data-src="/media/glow-pre" data-hoverplay aria-hidden="true"></video>
+        <div class="svc__body"><h3 lang="en" dir="ltr"><span class="t-sans">Product</span> <span class="t-serif">films</span></h3><p class="svc__he">פרסומות מוצר</p><p>המוצר שלכם באור הכי טוב שלו. מקרו, טקסטורות ותנועה, פרסומת שגורמת לרצות לגעת במסך.</p></div>
+      </li>
+      <li class="svc svc--wide tilt">
+        <video muted loop playsinline preload="none" data-src="/media/farm-pre" data-hoverplay aria-hidden="true"></video>
+        <div class="svc__body"><h3 lang="en" dir="ltr"><span class="t-sans">Brand</span> <span class="t-serif">films</span></h3><p class="svc__he">סרטי מותג</p><p>סיפור, אווירה ורגש. סרט שמספר מי אתם ולמה מתאהבים בכם, בלי להגיד את זה במילים.</p></div>
+      </li>
+      <li class="svc tilt">
+        <video muted loop playsinline preload="none" data-src="/media/ugc-pre" data-hoverplay aria-hidden="true"></video>
+        <div class="svc__body"><h3 lang="en" dir="ltr"><span class="t-sans">AI</span> <span class="t-serif">UGC</span></h3><p class="svc__he">תוכן UGC ב-AI</p><p>דמויות שנבנות במיוחד למותג שלכם. מרגיש אותנטי, נראה מושלם.</p></div>
+      </li>
+      <li class="svc tilt">
+        <video muted loop playsinline preload="none" data-src="/media/protect-pre" data-hoverplay aria-hidden="true"></video>
+        <div class="svc__body"><h3 lang="en" dir="ltr"><span class="t-sans">Social</span> <span class="t-serif">content</span></h3><p class="svc__he">תוכן לרשתות</p><p>רילסים, סטוריז ומודעות שעוצרים את הגלילה כבר בשנייה הראשונה.</p></div>
+      </li>
+      <li class="svc tilt">
+        <video muted loop playsinline preload="none" data-src="/media/reel-pre" data-hoverplay aria-hidden="true"></video>
+        <div class="svc__body"><h3 lang="en" dir="ltr"><span class="t-sans">Impossible</span> <span class="t-serif">worlds</span></h3><p class="svc__he">עולמות בלתי אפשריים</p><p>דרקון מעל העננים, ג׳ונגל בתוך ארון. הרעיון הכי פרוע שלכם, בפריים אחד.</p></div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- PROCESS: from prompt to frame -->
+  <section class="process" id="process" aria-labelledby="process-title">
+    <div class="process__pin">
+      <div class="process__copy">
+        <p class="eyebrow" lang="en" dir="ltr">The Process</p>
+        <h2 class="title" id="process-title" lang="en" dir="ltr"><span class="t-sans">From prompt</span><br><span class="t-sans">to</span> <span class="t-serif">frame</span></h2>
+        <ol class="steps">
+          <li class="step is-active"><span class="step__en" lang="en" dir="ltr">Idea</span><span class="step__he">רעיון</span></li>
+          <li class="step"><span class="step__en" lang="en" dir="ltr">Storyboard</span><span class="step__he">סטוריבורד</span></li>
+          <li class="step"><span class="step__en" lang="en" dir="ltr">AI Production</span><span class="step__he">הפקה ב-AI</span></li>
+          <li class="step"><span class="step__en" lang="en" dir="ltr">Edit &amp; Sound</span><span class="step__he">עריכה וסאונד</span></li>
+          <li class="step"><span class="step__en" lang="en" dir="ltr">Delivery</span><span class="step__he">מסירה</span></li>
+        </ol>
+        <div class="step-desc">
+          <p class="is-active">הכול מתחיל בשיחה. אני לומדת את המותג, את הקהל ואת המטרה, ומזקקת קונספט אחד חד.</p>
+          <p>עוד לפני שנוצר פריים אחד, אתם רואים את הסרט כולו: שוטים, קצב ותנועת מצלמה.</p>
+          <p>כאן קורה הקסם. אני מייצרת, מכוונת ומלטשת כל שוט, עד שהוא מדויק.</p>
+          <p>עריכה, צבע, מוזיקה וסאונד. השלב שבו שוטים יפים הופכים לסרט שמרגישים.</p>
+          <p>קבצים מוכנים לכל פלטפורמה ולכל פורמט. מוכנים לעלות לאוויר.</p>
+        </div>
+      </div>
+
+      <div class="process__visual">
+        <div class="process__frame">
+          <video class="scrub" muted playsinline preload="none" poster="/media/bathroom-0.jpg" data-src="/media/bathroom-scrub.mp4" aria-label="סרטון MON CŒUR: חדר אמבטיה שהופך לג׳ונגל"></video>
+          <div class="prompt" aria-hidden="true">
+            <span class="prompt__label" lang="en">PROMPT</span>
+            <p class="prompt__text" dir="ltr" lang="en"><span class="prompt__typed"></span><span class="caret"></span></p>
+          </div>
+          <span class="rec" aria-hidden="true" lang="en"></span>
+          <span class="tc" aria-hidden="true" dir="ltr">00:00:00:00</span>
+          <div class="wave" aria-hidden="true"></div>
+          <ul class="formats" aria-hidden="true" dir="ltr"><li>9:16</li><li>4:5</li><li>1:1</li><li>16:9</li></ul>
+        </div>
+        <p class="process__note">בתמונה: <span lang="en">MON CŒUR</span>. הפרומפט להמחשה.</p>
+      </div>
+      <div class="process__bar" aria-hidden="true"><span></span></div>
+    </div>
+    <p class="sr-only">הפרומפט לדוגמה: Luxury marble bathroom at night, warm brass light. A woman in a silk robe opens the mirror cabinet and a living jungle bursts out, wrapping the Mon Cœur bottles.</p>
+  </section>
+
+  <!-- WHY -->
+  <section class="why" id="why" aria-labelledby="why-title">
+    <header class="section-head section-head--center">
+      <p class="eyebrow" lang="en" dir="ltr">Why BLISHOT</p>
+      <h2 class="sr-only" id="why-title">למה BLISHOT</h2>
+    </header>
+    <div class="why__grid">
+      <div class="why__item">
+        <p class="why__big" lang="en" dir="ltr"><span class="t-sans">No</span> <span class="t-serif">camera.</span></p>
+        <p>בלי ימי צילום, בלי ציוד ובלי לוקיישנים. כל ההפקה קורית בסטודיו.</p>
+      </div>
+      <div class="why__item">
+        <p class="why__big" lang="en" dir="ltr"><span class="t-sans">No</span> <span class="t-serif">waiting.</span></p>
+        <p>בלי לתאם צוותים, שחקנים ומזג אוויר. מרעיון לסרט, בדרך הקצרה.</p>
+      </div>
+      <div class="why__item">
+        <p class="why__big" lang="en" dir="ltr"><span class="t-sans">No</span> <span class="t-serif">limits.</span></p>
+        <p>אם אפשר לדמיין את זה, אפשר לראות את זה על המסך. הכול פתוח.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS: hidden until real quotes are added. Remove "hidden" and fill in. -->
+  <section class="kind" id="kind-words" aria-labelledby="kind-title" hidden>
+    <h2 class="title title--sm" id="kind-title" lang="en" dir="ltr"><span class="t-sans">Kind</span> <span class="t-serif">words</span></h2>
+    <div class="kind__grid">
+      <figure class="quote"><blockquote><p>[ציטוט מלקוח]</p></blockquote><figcaption><strong>[שם]</strong><span>[תפקיד, מותג]</span></figcaption></figure>
+      <figure class="quote"><blockquote><p>[ציטוט מלקוח]</p></blockquote><figcaption><strong>[שם]</strong><span>[תפקיד, מותג]</span></figcaption></figure>
+      <figure class="quote"><blockquote><p>[ציטוט מלקוח]</p></blockquote><figcaption><strong>[שם]</strong><span>[תפקיד, מותג]</span></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <header class="section-head section-head--center">
+      <p class="eyebrow" lang="en" dir="ltr">FAQ</p>
+      <h2 class="title" id="faq-title" lang="en" dir="ltr"><span class="t-sans">Good</span> <span class="t-serif">questions</span></h2>
+    </header>
+    <div class="faq__list">
+      <details><summary>מה זו בעצם פרסומת AI?</summary><div class="faq__a"><p>סרטון פרסומת שכל הפריימים בו נוצרו בבינה מלאכותית, בלי מצלמה ובלי סט. מאחורי כל פריים עומדים קונספט, בימוי, עריכה וסאונד, בדיוק כמו בהפקה רגילה. רק בלי המגבלות של העולם האמיתי.</p></div></details>
+      <details><summary>המוצר שלי ייראה כמו המוצר האמיתי?</summary><div class="faq__a"><p>כן. אני עובדת מהתמונות של המוצר שלכם ושומרת על האריזה, הלוגו והצבעים, כדי שמה שרואים בסרט זה מה שמוצאים על המדף.</p></div></details>
+      <details><summary>כמה זמן לוקח פרויקט?</summary><div class="faq__a"><p>תלוי בהיקף. מודעה קצרה לרשתות זריזה הרבה יותר מסרט מותג מלא. אחרי שיחת ההיכרות תקבלו לוח זמנים מדויק.</p></div></details>
+      <details><summary>כמה זה עולה?</summary><div class="faq__a"><p>כל פרויקט מתומחר לפי ההיקף, מספר הסרטונים והפורמטים. ספרו לי מה אתם צריכים, ואחזור אליכם עם הצעה מסודרת.</p></div></details>
+      <details><summary>באילו פורמטים אקבל את הסרטון?</summary><div class="faq__a"><p>בפורמט שמתאים לכל פלטפורמה: <span dir="ltr">9:16</span> לרילס וסטוריז, <span dir="ltr">4:5</span> ו-<span dir="ltr">1:1</span> לפיד, ו-<span dir="ltr">16:9</span> ליוטיוב ולאתר.</p></div></details>
+      <details><summary>אפשר לבקש שינויים בדרך?</summary><div class="faq__a"><p>בטח. אתם מאשרים כל שלב לפני שממשיכים, מהקונספט ועד הסטוריבורד, כך שאין הפתעות בסוף.</p></div></details>
+      <details><summary>מה אני צריך להביא?</summary><div class="faq__a"><p>את המוצר, או תמונות טובות שלו, ואת מה שאתם רוצים להגיד. את כל השאר אני לוקחת על עצמי.</p></div></details>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="lens3d" aria-hidden="true">
+      <div class="lens3d__ring lens3d__ring--1"></div>
+      <div class="lens3d__ring lens3d__ring--2"></div>
+      <div class="lens3d__ring lens3d__ring--3"></div>
+      <div class="lens3d__core"></div>
+    </div>
+    <div class="contact__head">
+      <p class="eyebrow" lang="en" dir="ltr">Contact</p>
+      <h2 class="contact__title" id="contact-title" lang="en" dir="ltr">
+        <span class="mask"><span class="t-sans">Your next</span></span>
+        <span class="mask"><span class="t-serif">frame starts here.</span></span>
+      </h2>
+      <p class="contact__lead">יש לכם מוצר. לי יש את הדמיון. בואו נדבר על הפרסומת הבאה שלכם.</p>
+      <div class="contact__links">
+        <a class="btn btn--metal magnetic" data-contact="whatsapp" href="#contact" target="_blank" rel="noopener">וואטסאפ</a>
+        <a class="btn btn--glass magnetic" data-contact="email" href="#contact"><span data-contact-text="email">מייל</span></a>
+        <a class="btn btn--glass magnetic" data-contact="instagram" href="#contact" target="_blank" rel="noopener"><span data-contact-text="instagram">אינסטגרם</span></a>
+      </div>
+    </div>
+
+    <form class="brief" novalidate>
+      <p class="brief__title">או ספרו לי בקצרה, ואחזור אליכם</p>
+      <div class="brief__row">
+        <div class="field"><input id="f-name" name="name" type="text" autocomplete="name" placeholder=" " required><label for="f-name">איך קוראים לך?</label></div>
+        <div class="field"><input id="f-brand" name="brand" type="text" autocomplete="organization" placeholder=" "><label for="f-brand">שם המותג</label></div>
+      </div>
+      <fieldset class="chips">
+        <legend>מה אתם צריכים?</legend>
+        <label><input type="radio" name="type" value="פרסומת מוצר"><span>פרסומת מוצר</span></label>
+        <label><input type="radio" name="type" value="סרט מותג"><span>סרט מותג</span></label>
+        <label><input type="radio" name="type" value="UGC ב-AI"><span>UGC ב-AI</span></label>
+        <label><input type="radio" name="type" value="תוכן לרשתות"><span>תוכן לרשתות</span></label>
+        <label><input type="radio" name="type" value="עוד לא בטוחים"><span>עוד לא בטוחים</span></label>
+      </fieldset>
+      <div class="field"><textarea id="f-msg" name="msg" rows="2" placeholder=" "></textarea><label for="f-msg">כמה מילים על הפרויקט (לא חובה)</label></div>
+      <button class="btn btn--metal btn--wide magnetic" type="submit">שליחה בוואטסאפ</button>
+      <p class="brief__status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <svg class="footer__logo" role="img" aria-label="BLISHOT"><use href="#logo"/></svg>
+  <div class="footer__row">
+    <p class="footer__slogan" lang="en" dir="ltr">NO CAMERA. NO LIMITS.</p>
+    <nav aria-label="ניווט תחתון"><a href="#work">עבודות</a><a href="#services">שירותים</a><a href="#process">תהליך</a><a href="#faq">שאלות</a><a href="#contact">צור קשר</a></nav>
+    <button class="to-top" type="button">למעלה <span aria-hidden="true">↑</span></button>
+  </div>
+  <p class="footer__copy">© <span data-year>2026</span> BLISHOT · סטודיו לפרסומות AI</p>
+</footer>
+
+<dialog class="player" aria-label="נגן וידאו">
+  <div class="player__inner">
+    <div class="player__bar">
+      <p class="player__caption" dir="auto"></p>
+      <button class="player__close" type="button" aria-label="סגירת הנגן"><span aria-hidden="true"></span></button>
+    </div>
+    <video class="player__video" controls playsinline></video>
+  </div>
+</dialog>
+</body>
+</html>
